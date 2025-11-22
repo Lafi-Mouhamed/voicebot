@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tip Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Tip Calculator</h2>
+    <input type="number" id="billAmount" placeholder="Bill Amount ($)" min="0" />
+    <input type="number" id="tipPercentage" placeholder="Tip Percentage (%)" min="0" />
+    <button onclick="calculateTip()">Calculate</button>
+
+    <div class="results">
+      <p>Tip Amount: <span id="tipAmount">$0.00</span></p>
+      <p>Total Bill: <span id="totalBill">$0.00</span></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
